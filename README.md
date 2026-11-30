@@ -118,7 +118,7 @@ The main outputs are found in `research-out/`. This table describes what the fil
 | `extras/*.typ` | Optional supporting reports: up to 6 files, maximum 3 pages each, excluding references. |
 | `experiments/experiment.typ` | Only if small experiments are run: a report linking to the supporting files, maximum 2 pages excluding references. |
  
-The `tracker/` and `notes/` directories are also part of the handover, so you can verify the screening decisions and supporting reasoning. Typst reports are compiled to PDFs under `research-out/outputs/`, mirroring their source paths, and recompiled after edits. The instructions set the formatting and writing standards; page limits are ceilings, not targets.
+The `tracker/` and `notes/` directories are also part of the handover, so you can verify the screening decisions and supporting reasoning. Typst reports are compiled to PDFs under `research-out/outputs/`, mirroring their source paths, and recompiled after edits. The instructions also specify the formatting and writing standards.
 
 ## Instructions and Project Specs
 
