@@ -31,7 +31,7 @@ For arXiv, stage one work should be done by looking at the internet to find pape
 
 Before we talk about deliverables it's important to understand what we're trying to accomplish. The main aims of the literature review, basically what questions I'm expecting answered from this exercise: 
 
-[[*Talk about your broad aims. What are you looking for from this exercise*]]
+[[*Talk about your broad aims. What are you looking for from this review.*]]
 
 Deliverables:
 
